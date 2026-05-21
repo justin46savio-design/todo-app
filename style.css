@@ -1,0 +1,150 @@
+/* RESET */
+
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+/* BODY */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  background-color: #0f172a;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  min-height: 100vh;
+
+}
+
+/* APP */
+
+.todo-app {
+
+  width: 90%;
+  max-width: 500px;
+
+  background-color: #1e293b;
+
+  padding: 30px;
+
+  border-radius: 12px;
+
+}
+
+/* TITLE */
+
+h1 {
+
+  text-align: center;
+
+  margin-bottom: 20px;
+
+}
+
+/* FORM */
+
+form {
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+
+}
+
+input {
+
+  flex: 1;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 8px;
+
+}
+
+button {
+
+  padding: 12px 16px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+}
+
+/* FILTERS */
+
+.filters {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+
+}
+
+/* TASK LIST */
+
+#todo-list {
+
+  list-style: none;
+
+}
+
+/* TASK ITEM */
+
+.todo-item {
+
+  background-color: #334155;
+
+  padding: 15px;
+
+  border-radius: 8px;
+
+  margin-bottom: 10px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+/* COMPLETED */
+
+.completed span {
+
+  text-decoration: line-through;
+
+  opacity: 0.6;
+
+}
+
+/* ACTION BUTTONS */
+
+.actions {
+
+  display: flex;
+
+  gap: 8px;
+
+}
